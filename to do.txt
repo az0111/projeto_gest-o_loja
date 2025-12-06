@@ -1,0 +1,43 @@
+# Iniciar o processo de modularização do sistema:
+- Modularizar o Banco de Dados do estoque;
+- Tornar o Banco de Dados persistente;
+- Criar uma Landing Screen que levará aos módulos de Vendas e Estoque;
+- Modularizar PDV e ESTOQUE
+
+
+# Implementações necessárias:
+- ESTOQUE (CATÁLOGO) [CRUD]
+-- Create Record
+-- Read Record
+-- Update Record
+-- Delete Record
+- Banco de Dados dos Clientes
+- Banco de Dados das Vendas
+- PDV [CRUD]
+-- Create Record
+-- Read Record
+-- Update Record
+-- Delete Record
+
+Lista de Tarefas:
+
+#1
+Modularizar o Banco de Dados do Estoque;
+ - Iremos pegar o que esta em loja e modularizar ele, criando db_estoque.
+Tornar o Banco de dados do Estoque PERSISTENTE
+ - Iremos utilizar .txt para relacionar os produto em estoque. 
+Desenvolver e criar o Banco de dados de CLIENTES (Já modularizado)
+ - Utilizaremos os seguintes dados (nome/razão social, cnpj/cpf, e-mail, telefone)
+Desenvolver e criar o Banco de dados de VENDAS (Já modularizado)
+
+#2
+Implementar o CRUD de produtos no Estoque;
+Implementar o CRUD de Clientes; [depende da criação/desenvolvimento do banco de dados]
+
+#3
+Refatorar/Criar as Telas: 
+-PRINCIPAL
+--ESTOQUE
+--PDV
+--CLIENTE;
+

@@ -1,0 +1,11 @@
+{"nome":"Ana Paula Ferreira","documento":"456.789.012-33","telefone":"(41) 99903-7711","email":"apferreira@email.com","endereco":{"cep":"80010030","numero":"900"}},
+{"nome":"Orion Engenharia Ltda","documento":"11.987.654/0001-09","telefone":"(19) 3900-1122","email":"engenharia@orion.com","endereco":{"cep":"13015020","numero":"555"}},
+{"nome":"Carlos Alberto de Souza","documento":"345.678.901-22","telefone":"(31) 98765-3321","email":"carlossouza@email.com","endereco":{"cep":"30120010","numero":"1500"}},
+{"nome":"Boreal Indústria Têxtil EPP","documento":"90.123.456/0001-18","telefone":"(62) 3500-8800","email":"contato@borealtextil.com","endereco":{"cep":"74015020","numero":"77"}},
+{"nome":"Ricardo Mendes Lima","documento":"567.890.123-44","telefone":"(62) 99821-1100","email":"ricardoml@email.com","endereco":{"cep":"74215030","numero":"520"}},
+{"nome":"Soluções Financeiras Aurora Ltda","documento":"89.012.345/0001-27","telefone":"(41) 3333-8899","email":"contato@aurorafin.com","endereco":{"cep":"80060010","numero":"1120"}},
+{"nome":"João Henrique da Costa","documento":"123.456.789-00","telefone":"(11) 98877-6655","email":"joaocosta@email.com","endereco":{"cep":"02233010","numero":"210"}},
+{"nome":"Epsilon Equipamentos Médicos Ltda","documento":"56.789.012/0001-54","telefone":"(51) 99922-3344","email":"contato@epsilonmed.com","endereco":{"cep":"90110150","numero":"1020"}},
+{"nome":"Ômega Representações Comerciais ME","documento":"78.901.234/0001-36","telefone":"(85) 98877-6655","email":"comercial@omegarep.com","endereco":{"cep":"60025000","numero":"440"}},
+{"nome":"Zeta Construções e Reformas Ltda","documento":"67.890.123/0001-45","telefone":"(71) 3344-5566","email":"atendimento@zetaconstrucao.com","endereco":{"cep":"40010000","numero":"89"}},
+{"nome":"Maria Eduarda Ramos","documento":"234.567.890-11","telefone":"(21) 99788-4422","email":"mariaeramos@email.com","endereco":{"cep":"20520060","numero":"560"}}

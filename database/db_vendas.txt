@@ -1,0 +1,151 @@
+numero pedido
+Vendedor Responsavel
+data pedido
+nome_cliente
+nome_do(s)_produto(s)
+        forma_de_pagamento
+        quantidade
+        preço_unitário
+        preço_total
+
+entrega
+        prazo
+        endereco
+        retirada
+
+--------------------------------------------------------------------------------------------------------
+
+Número do pedido: 0001
+Data do pedido: 18/02/2025
+Cliente: Epsilon Equipamentos Médicos Ltda
+Produtos:
+
+        Produto: Monitor Gamer Samsung Odyssey G7 27"
+
+        Forma de pagamento: Boleto 30 dias
+
+        Quantidade: 2
+
+        Preço unitário: R$ 3.599,99
+
+        Preço total: R$ 7.199,98
+
+Entrega:
+
+        Prazo: 5 dias úteis
+
+        Endereço: Av. Praia de Belas, 1020 – CEP 90110150
+
+        Retirada: Não
+
+--------------------------------------------------------------------------------------------------------
+
+Número do pedido: 0002
+Data do pedido: 18/02/2025
+Cliente: Zeta Construções e Reformas Ltda
+Produtos:
+
+        Produto: Playstation 5 (Mídia Física)
+
+        Forma de pagamento: PIX à vista
+
+        Quantidade: 1
+
+        Preço unitário: R$ 4.699,90
+
+        Preço total: R$ 4.699,90
+
+Entrega:
+
+        Prazo: 7 dias úteis
+
+        Endereço: Rua do Comércio, 89 – CEP 40010000
+
+        Retirada: Não
+
+--------------------------------------------------------------------------------------------------------
+
+Número do pedido: 0003
+Data do pedido: 18/02/2025
+Cliente: Maria Eduarda Ramos
+Produtos:
+
+        Produto: Mouse Gamer Logitech G Pro X Superlight
+
+        Forma de pagamento: Cartão de crédito (2x)
+
+        Quantidade: 1
+
+        Preço unitário: R$ 799,00
+
+        Preço total: R$ 799,00
+
+Entrega:
+
+        Prazo: 3 dias úteis
+
+        Endereço: Rua Haddock Lobo, 560 – CEP 20520060
+
+        Retirada: Não
+
+--------------------------------------------------------------------------------------------------------
+
+Número do pedido: 0004
+Data do pedido: 18/02/2025
+Cliente: Soluções Financeiras Aurora Ltda
+Produtos:
+
+Produto: Assinatura Xbox Game Pass Ultimate (12 meses)
+
+        Forma de pagamento: Cartão corporativo (1x)
+
+        Quantidade: 5
+
+        Preço unitário: R$ 539,88
+
+        Preço total: R$ 2.699,40
+
+Entrega:
+
+        Prazo: Imediato (entrega digital)
+
+        Endereço: Av. Sete de Setembro, 1120 – CEP 80060010
+
+        Retirada: Não
+
+--------------------------------------------------------------------------------------------------------
+
+Número do pedido: 0005
+Data do pedido: 18/02/2025
+Cliente: Ricardo Mendes Lima
+Produtos:
+
+Produto: Jogo Hogwarts Legacy (PS5)
+
+Forma de pagamento: Boleto 14 dias
+
+Quantidade: 2
+
+Preço unitário: R$ 299,90
+
+Preço total: R$ 599,80
+
+Entrega:
+
+Prazo: 4 dias úteis
+
+Endereço: Rua T-63, 520 – CEP 74215030
+
+Retirada: Não
+
+{"numero_pedido":"0001","vendedor_responsavel":none,"data_pedido":"18/02/2025","nome_cliente":"Epsilon Equipamentos Médicos Ltda","produtos":{"nome_do_produto":"Monitor Gamer Samsung Odyssey G7 27\"","forma_de_pagamento":"Boleto 30 dias","quantidade":2,"preco_unitario":"R$ 3.599,99","preco_total":"R$ 7.199,98"},"entrega":{"prazo":"5 dias úteis","endereco":"Av. Praia de Belas, 1020 – CEP 90110150","retirada":"Não"}}
+{"numero_pedido":"0002","vendedor_responsavel":none,"data_pedido":"18/02/2025","nome_cliente":"Zeta Construções e Reformas Ltda","produtos":{"nome_do_produto":"Playstation 5 (Mídia Física)","forma_de_pagamento":"PIX à vista","quantidade":1,"preco_unitario":"R$ 4.699,90","preco_total":"R$ 4.699,90"},"entrega":{"prazo":"7 dias úteis","endereco":"Rua do Comércio, 89 – CEP 40010000","retirada":"Não"}}
+{"numero_pedido":"0003","vendedor_responsavel":none,"data_pedido":"18/02/2025","nome_cliente":"Maria Eduarda Ramos","produtos":{"nome_do_produto":"Mouse Gamer Logitech G Pro X Superlight","forma_de_pagamento":"Cartão de crédito (2x)","quantidade":1,"preco_unitario":"R$ 799,00","preco_total":"R$ 799,00"},"entrega":{"prazo":"3 dias úteis","endereco":"Rua Haddock Lobo, 560 – CEP 20520060","retirada":"Não"}}
+{"numero_pedido":"0004","vendedor_responsavel":none,"data_pedido":"18/02/2025","nome_cliente":"Soluções Financeiras Aurora Ltda","produtos":{"nome_do_produto":"Assinatura Xbox Game Pass Ultimate (12 meses)","forma_de_pagamento":"Cartão corporativo (1x)","quantidade":5,"preco_unitario":"R$ 539,88","preco_total":"R$ 2.699,40"},"entrega":{"prazo":"Imediato (entrega digital)","endereco":"Av. Sete de Setembro, 1120 – CEP 80060010","retirada":"Não"}}
+{"numero_pedido":"0005","vendedor_responsavel":none,"data_pedido":"18/02/2025","nome_cliente":"Ricardo Mendes Lima","produtos":{"nome_do_produto":"Jogo Hogwarts Legacy (PS5)","forma_de_pagamento":"Boleto 14 dias","quantidade":2,"preco_unitario":"R$ 299,90","preco_total":"R$ 599,80"},"entrega":{"prazo":"4 dias úteis","endereco":"Rua T-63, 520 – CEP 74215030","retirada":"Não"}}
+
+{"numero_pedido":"0001","data_pedido":"18/02/2025","nome_cliente":"Epsilon Equipamentos Médicos Ltda","produtos":{"nome_do_produto":"Monitor Gamer Samsung Odyssey G7 27\"","forma_de_pagamento":"Boleto 30 dias","quantidade":2,"preco_unitario":"R$ 3.599,99","preco_total":"R$ 7.199,98"},"entrega":{"prazo":"5 dias úteis","endereco":"Av. Praia de Belas, 1020 – CEP 90110150","retirada":"Não"}}
+{"numero_pedido":"0002","data_pedido":"18/02/2025","nome_cliente":"Zeta Construções e Reformas Ltda","produtos":{"nome_do_produto":"Playstation 5 (Mídia Física)","forma_de_pagamento":"PIX à vista","quantidade":1,"preco_unitario":"R$ 4.699,90","preco_total":"R$ 4.699,90"},"entrega":{"prazo":"7 dias úteis","endereco":"Rua do Comércio, 89 – CEP 40010000","retirada":"Não"}}
+{"numero_pedido":"0003","data_pedido":"18/02/2025","nome_cliente":"Maria Eduarda Ramos","produtos":{"nome_do_produto":"Mouse Gamer Logitech G Pro X Superlight","forma_de_pagamento":"Cartão de crédito (2x)","quantidade":1,"preco_unitario":"R$ 799,00","preco_total":"R$ 799,00"},"entrega":{"prazo":"3 dias úteis","endereco":"Rua Haddock Lobo, 560 – CEP 20520060","retirada":"Não"}}
+{"numero_pedido":"0004","data_pedido":"18/02/2025","nome_cliente":"Soluções Financeiras Aurora Ltda","produtos":{"nome_do_produto":"Assinatura Xbox Game Pass Ultimate (12 meses)","forma_de_pagamento":"Cartão corporativo (1x)","quantidade":5,"preco_unitario":"R$ 539,88","preco_total":"R$ 2.699,40"},"entrega":{"prazo":"Imediato (entrega digital)","endereco":"Av. Sete de Setembro, 1120 – CEP 80060010","retirada":"Não"}}
+{"numero_pedido":"0005","data_pedido":"18/02/2025","nome_cliente":"Ricardo Mendes Lima","produtos":{"nome_do_produto":"Jogo Hogwarts Legacy (PS5)","forma_de_pagamento":"Boleto 14 dias","quantidade":2,"preco_unitario":"R$ 299,90","preco_total":"R$ 599,80"},"entrega":{"prazo":"4 dias úteis","endereco":"Rua T-63, 520 – CEP 74215030","retirada":"Não"}}
